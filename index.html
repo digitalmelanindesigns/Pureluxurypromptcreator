@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="logoDot"></div>
+      <div>
+        <h1>Million Dollar Doll Generator</h1>
+        <p>Ultra-polished glam doll prompts. Presets + search + randomize. Optional Text Sticker adds glossy 3D words.</p>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <input id="search" placeholder="Search sections (lashes, air max-style, fur coat, cap, text sticker)..." />
+      <button class="btn" id="clearAll">Clear All</button>
+      <button class="btn" id="resetDefaults">Reset Defaults</button>
+      <button class="btn primary" id="randomize">Randomize</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="card">
+      <div class="card-hd">
+        <h2>Presets</h2>
+        <div class="badgeRow">
+          <button class="chip preset" data-preset="A">A: Soft Luxe</button>
+          <button class="chip preset" data-preset="B">B: Street Glam</button>
+          <button class="chip preset" data-preset="C">C: Million Dollar (Orange Fur)</button>
+        </div>
+      </div>
+
+      <div class="card-bd">
+        <div class="formRow">
+          <div class="field">
+            <label>Character Name (optional)</label>
+            <input id="charName" placeholder="e.g., Bree" />
+          </div>
+          <div class="field">
+            <label>Nameplate / Necklace text (optional)</label>
+            <input id="nameplate" placeholder='e.g., "QUEEN" "BOSS" "BREE"' />
+          </div>
+        </div>
+
+        <div class="formRow">
+          <div class="field">
+            <label>Custom Colors (optional)</label>
+            <input id="customColors" placeholder="e.g., orange + gold, blush + champagne, red + black" />
+          </div>
+          <div class="field">
+            <label>Extra Notes (optional)</label>
+            <input id="extraNotes" placeholder="e.g., toy-box depth, glossy highlights, clean cutout" />
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3>Text Sticker (Optional Words)</h3>
+
+        <div class="formRow">
+          <div class="field">
+            <label>Text Sticker Template</label>
+            <select id="textTemplate">
+              <option value="">(none)</option>
+              <option>Million Dollar Baby</option>
+              <option>High Off Life</option>
+              <option>Baddie Mode</option>
+              <option>Boss Energy</option>
+              <option>CEO Energy</option>
+              <option>Soft Life</option>
+              <option>Brown &amp; Beautiful</option>
+              <option>Mocha Magic</option>
+              <option>Rich Girl Era</option>
+              <option>That Girl</option>
+              <option>Glow Up Season</option>
+              <option>Booked &amp; Busy</option>
+              <option>Pretty &amp; Paid</option>
+              <option>Luxury Lifestyle</option>
+              <option>Out My Way</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Text Sticker Phrase (optional)</label>
+            <input id="textSticker" placeholder='e.g., "MILLION DOLLAR BABY"' />
+          </div>
+        </div>
+
+        <div class="formRow">
+          <div class="field">
+            <label>Text Sticker Placement</label>
+            <input id="textPlacement" placeholder="e.g., centered bottom, across chest, floating in front, behind character" />
+          </div>
+          <div class="field">
+            <label>Text Sticker Colorway</label>
+            <input id="textColorway" placeholder="e.g., orange-gold chrome, pink-purple chrome, white-gold" />
+          </div>
+        </div>
+
+        <div class="formRow">
+          <div class="field">
+            <label>Text Sticker Style Notes</label>
+            <input id="textStyle" placeholder="e.g., glossy 3D bubble letters, thick outline, heavy shine, sparkles" />
+          </div>
+          <div class="field">
+            <label>Private Brand Notes (YOU type anything)</label>
+            <input id="privateBrands" placeholder="e.g., your personal shoe/bag brand notes (not auto-suggested)" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-hd">
+        <h2>Builder</h2>
+        <div class="hint">Tap pills to select. Some sections allow multiple selections.</div>
+      </div>
+      <div class="card-bd">
+        <div id="sections"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-hd">
+        <h2>Prompt Output</h2>
+        <div class="rightBtns">
+          <button class="btn" id="copyPrompt">Copy</button>
+        </div>
+      </div>
+      <div class="card-bd">
+        <textarea id="output" spellcheck="false"></textarea>
+        <div class="small">Tip: Turn “Text Sticker (Words)” ON to add glossy bubble text like your example.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span class="dot"></span>
+    <span>Built for high-gloss glam doll prompts.</span>
+  </footer>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
